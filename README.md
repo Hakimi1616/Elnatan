@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://hakimi1616.github.io/elnatan-portfolio/" target="_blank" rel="noopener noreferrer">
+  <a href="https://hakimi1616.github.io/Elnatan/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Live%20Portfolio-Open%20Site-38bdf8?style=for-the-badge&logo=githubpages&logoColor=060913" alt="Live Portfolio">
   </a>
-  <a href="https://github.com/hakimi1616/elnatan-portfolio" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Repo-elnatan--portfolio-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Repository">
+  <a href="https://github.com/hakimi1616/Elnatan" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Repo-Elnatan-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Repository">
   </a>
   <a href="https://t.me/Elnatan1616" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Telegram-@Elnatan1616-34d399?style=for-the-badge&logo=telegram&logoColor=060913" alt="Telegram">
@@ -45,9 +45,9 @@ I am **Elnatan Wuletaw**, widely known as **GHOST IN THE MACHINE**, a 4th-year S
 
 | Project | Live Route | Summary | Stack |
 | :--- | :--- | :--- | :--- |
-| **Portfolio Hub** | [Open Hub](https://hakimi1616.github.io/elnatan-portfolio/) | Bento grid, domain filtering, spec modal &amp; `Ctrl/Cmd + K` quick jump | `HTML5` `Tailwind CSS` `ES6+` |
-| **Ministry of Health HMS** | [moh-project.html](https://hakimi1616.github.io/elnatan-portfolio/moh-project.html) | Multi-stakeholder Hospital Management System (triage queues, pharmacy alerts, billing) | `Java` `Swing` `ERP` `SQL` |
-| **Elnatan HQ** | [hq-project.html](https://hakimi1616.github.io/elnatan-portfolio/hq-project.html) | Storefront &amp; creator kit hub with category filtering and inquiry bag state | `TypeScript` `React` `UI/UX` |
+| **Portfolio Hub** | [Open Hub](https://hakimi1616.github.io/Elnatan/) | Bento grid, domain filtering, spec modal &amp; `Ctrl/Cmd + K` quick jump | `HTML5` `Tailwind CSS` `ES6+` |
+| **Ministry of Health HMS** | [moh-project.html](https://hakimi1616.github.io/Elnatan/moh-project.html) | Multi-stakeholder Hospital Management System (triage queues, pharmacy alerts, billing) | `Java` `Swing` `ERP` `SQL` |
+| **Elnatan HQ** | [hq-project.html](https://hakimi1616.github.io/Elnatan/hq-project.html) | Storefront &amp; creator kit hub with category filtering and inquiry bag state | `TypeScript` `React` `UI/UX` |
 
 ---
 
@@ -58,7 +58,7 @@ I am **Elnatan Wuletaw**, widely known as **GHOST IN THE MACHINE**, a 4th-year S
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hakimi1616&theme=tokyonight&hide_border=true" alt="Elnatan GitHub Streak" />
 </p>
 
-> *Note: If external stat cards fail to load on your network, view live activity on [GitHub](https://github.com/hakimi1616) or open the [Live Portfolio](https://hakimi1616.github.io/elnatan-portfolio/).*
+> *Note: If external stat cards fail to load on your network, view live activity on [GitHub](https://github.com/hakimi1616) or open the [Live Portfolio](https://hakimi1616.github.io/Elnatan/).*
 
 ---
 
