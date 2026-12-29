@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elnatan HQ | E-Commerce & Brand Hub</title>
+
+    <script>
+        window.tailwind = window.tailwind || {};
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Space Grotesk', 'sans-serif'] },
+                    colors: {
+                        brand: '#6366f1',
+                        surface: '#0f172a',
+                        accent: '#2dd4bf'
+                    }
+                }
+            }
+        };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="antialiased min-h-screen">
+    <div class="aura"></div>
+
+    <!-- Top Bar -->
+    <header class="sticky top-0 z-40 px-4 md:px-6 py-4">
+        <div class="max-w-6xl mx-auto glass-card rounded-2xl px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+            <a href="./index.html#projects" class="inline-flex items-center gap-2 text-sm font-bold text-slate-300 hover:text-white transition">
+                <i class="fas fa-arrow-left text-accent"></i> Back to Portfolio
+            </a>
+            <div class="flex items-center gap-4">
+                <span class="text-xs font-black tracking-widest uppercase text-accent">FULL-STACK • UI/UX</span>
+                <span class="px-3 py-1 rounded-full bg-brand/20 text-white text-xs font-bold">
+                    <i class="fas fa-bag-shopping mr-1 text-accent"></i> Inquiry Bag: <span id="bagCount">0</span>
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-10 space-y-10">
+        <!-- Hero -->
+        <section class="glass-card rounded-[2.5rem] p-8 md:p-12">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-xl bg-accent/15 text-accent text-xs font-black uppercase tracking-wider mb-6">
+                <i class="fas fa-bolt"></i> Commerce Case Study
+            </div>
+            <h1 class="text-4xl md:text-6xl font-black tracking-tight mb-4 italic">
+                Elnatan <span class="gradient-text">HQ</span>
+            </h1>
+            <p class="text-slate-300 text-base md:text-lg max-w-3xl leading-relaxed">
+                A digital storefront and creator hub built for fast page loads, glassmorphic product cards, and direct client orders via WhatsApp or Telegram.
+            </p>
+        </section>
+
+        <!-- Filter & Catalog -->
+        <section class="glass-card rounded-[2.5rem] p-8 md:p-10 space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+                <h2 class="text-2xl font-bold">Featured Drops & Packages</h2>
+                <div class="flex flex-wrap gap-2">
+                    <button type="button" data-filter="all" class="hq-filter bg-brand text-white px-4 py-2 rounded-xl text-xs font-black uppercase">All</button>
+                    <button type="button" data-filter="web" class="hq-filter bg-slate-800/70 text-slate-300 hover:text-white px-4 py-2 rounded-xl text-xs font-black uppercase">Web Kits</button>
+                    <button type="button" data-filter="media" class="hq-filter bg-slate-800/70 text-slate-300 hover:text-white px-4 py-2 rounded-xl text-xs font-black uppercase">Media Packs</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <article data-category="web" class="hq-item rounded-3xl bg-slate-900/70 border border-white/10 p-6 flex flex-col justify-between gap-5">
+                    <div>
+                        <span class="text-[11px] font-black uppercase tracking-wider text-brand">Web Kits</span>
+                        <h3 class="text-xl font-bold mt-2">SaaS Starter UI</h3>
+                        <p class="text-slate-400 text-sm mt-2">Responsive landing architecture with dark glass cards and clean navigation.</p>
+                    </div>
+                    <button type="button" class="add-bag-btn w-full bg-white text-slate-950 font-black text-xs uppercase py-3 rounded-xl hover:bg-accent transition">
+                        Add to Inquiry
+                    </button>
+                </article>
+
+                <article data-category="media" class="hq-item rounded-3xl bg-slate-900/70 border border-white/10 p-6 flex flex-col justify-between gap-5">
+                    <div>
+                        <span class="text-[11px] font-black uppercase tracking-wider text-accent">Media Packs</span>
+                        <h3 class="text-xl font-bold mt-2">Reels Cut Bundle</h3>
+                        <p class="text-slate-400 text-sm mt-2">Short-form pacing templates, transitions, and sound-design presets.</p>
+                    </div>
+                    <button type="button" class="add-bag-btn w-full bg-white text-slate-950 font-black text-xs uppercase py-3 rounded-xl hover:bg-accent transition">
+                        Add to Inquiry
+                    </button>
+                </article>
+
+                <article data-category="web" class="hq-item rounded-3xl bg-slate-900/70 border border-white/10 p-6 flex flex-col justify-between gap-5">
+                    <div>
+                        <span class="text-[11px] font-black uppercase tracking-wider text-brand">Web Kits</span>
+                        <h3 class="text-xl font-bold mt-2">ERP Admin Shell</h3>
+                        <p class="text-slate-400 text-sm mt-2">Data tables, role views, and modal workflows for internal tools.</p>
+                    </div>
+                    <button type="button" class="add-bag-btn w-full bg-white text-slate-950 font-black text-xs uppercase py-3 rounded-xl hover:bg-accent transition">
+                        Add to Inquiry
+                    </button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const filterBtns = document.querySelectorAll('.hq-filter');
+        const items = document.querySelectorAll('.hq-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.dataset.filter;
+
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-brand', 'text-white');
+                    b.classList.add('bg-slate-800/70', 'text-slate-300');
+                });
+                btn.classList.remove('bg-slate-800/70', 'text-slate-300');
+                btn.classList.add('bg-brand', 'text-white');
+
+                items.forEach(item => {
+                    const show = filter === 'all' || item.dataset.category === filter;
+                    item.classList.toggle('hidden', !show);
+                });
+            });
+        });
+
+        let bagCount = 0;
+        const bagCountEl = document.getElementById('bagCount');
+        document.querySelectorAll('.add-bag-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                bagCount += 1;
+                bagCountEl.textContent = String(bagCount);
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ministry of Health HMS | Elnatan Wuletaw</title>
+
+    <script>
+        window.tailwind = window.tailwind || {};
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Space Grotesk', 'sans-serif'] },
+                    colors: {
+                        brand: '#6366f1',
+                        surface: '#0f172a',
+                        accent: '#2dd4bf'
+                    }
+                }
+            }
+        };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="antialiased min-h-screen">
+    <div class="aura"></div>
+
+    <!-- Top Bar -->
+    <header class="sticky top-0 z-40 px-4 md:px-6 py-4">
+        <div class="max-w-6xl mx-auto glass-card rounded-2xl px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+            <a href="./index.html#projects" class="inline-flex items-center gap-2 text-sm font-bold text-slate-300 hover:text-white transition">
+                <i class="fas fa-arrow-left text-accent"></i> Back to Portfolio
+            </a>
+            <span class="text-xs font-black tracking-widest uppercase text-brand">JAVA • ERP • SWING</span>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-10 space-y-10">
+        <!-- Hero -->
+        <section class="glass-card rounded-[2.5rem] p-8 md:p-12">
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+                <div class="inline-flex items-center gap-3 px-4 py-2 rounded-xl bg-brand/15 text-accent text-xs font-black uppercase tracking-wider">
+                    <i class="fas fa-hospital"></i> Hospital Management System
+                </div>
+                <span class="text-xs text-slate-400 font-semibold">Interactive System Preview</span>
+            </div>
+
+            <h1 class="text-4xl md:text-6xl font-black tracking-tight mb-4">
+                Ministry of Health <span class="gradient-text">ERP</span>
+            </h1>
+            <p class="text-slate-300 text-base md:text-lg max-w-3xl leading-relaxed mb-8">
+                A multi-stakeholder healthcare workflow designed to synchronize patient triage, doctor prescriptions, pharmacy stock levels, and billing records in one place.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="rounded-2xl bg-slate-900/70 border border-white/10 p-5">
+                    <p class="text-xs uppercase tracking-wider text-slate-400 mb-1">Active Queue</p>
+                    <p id="queueCount" class="text-3xl font-black text-white">14</p>
+                </div>
+                <div class="rounded-2xl bg-slate-900/70 border border-white/10 p-5">
+                    <p class="text-xs uppercase tracking-wider text-slate-400 mb-1">Low-Stock Alerts</p>
+                    <p class="text-3xl font-black text-accent">2</p>
+                </div>
+                <div class="rounded-2xl bg-slate-900/70 border border-white/10 p-5">
+                    <p class="text-xs uppercase tracking-wider text-slate-400 mb-1">Daily Billing Sync</p>
+                    <p class="text-3xl font-black text-brand">99.4%</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Module Workspace -->
+        <section class="glass-card rounded-[2.5rem] p-8 md:p-10">
+            <div class="flex flex-wrap gap-3 mb-8">
+                <button type="button" data-tab="doctors" class="moh-tab bg-brand text-white px-5 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider transition">
+                    Doctors & Triage
+                </button>
+                <button type="button" data-tab="pharmacy" class="moh-tab bg-slate-800/70 text-slate-300 hover:text-white px-5 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider transition">
+                    Pharmacy Stock
+                </button>
+                <button type="button" data-tab="billing" class="moh-tab bg-slate-800/70 text-slate-300 hover:text-white px-5 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider transition">
+                    Billing & Claims
+                </button>
+            </div>
+
+            <!-- Doctors Tab -->
+            <div id="panel-doctors" class="moh-panel space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-4">
+                    <h2 class="text-2xl font-bold">Outpatient Queue</h2>
+                    <button id="checkInBtn" type="button" class="bg-accent text-slate-950 px-5 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider hover:opacity-90 transition">
+                        + Simulate Patient Check-In
+                    </button>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="text-slate-400 border-b border-white/10">
+                            <tr>
+                                <th class="py-3 pr-4">Token</th>
+                                <th class="py-3 pr-4">Patient</th>
+                                <th class="py-3 pr-4">Department</th>
+                                <th class="py-3">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="queueBody" class="divide-y divide-white/5 text-slate-200">
+                            <tr>
+                                <td class="py-3 pr-4 font-mono">MOH-104</td>
+                                <td class="py-3 pr-4">Selamawit T.</td>
+                                <td class="py-3 pr-4">Internal Medicine</td>
+                                <td class="py-3"><span class="px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold">In Consult</span></td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 pr-4 font-mono">MOH-105</td>
+                                <td class="py-3 pr-4">Dawit K.</td>
+                                <td class="py-3 pr-4">Pediatrics</td>
+                                <td class="py-3"><span class="px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold">Waiting</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Pharmacy Tab -->
+            <div id="panel-pharmacy" class="moh-panel hidden space-y-4">
+                <h2 class="text-2xl font-bold">Essential Medicine Inventory</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                    <div class="p-4 rounded-2xl bg-slate-900/70 border border-white/10 flex justify-between items-center">
+                        <div>
+                            <p class="font-bold">Amoxicillin 500mg</p>
+                            <p class="text-slate-400 text-xs">Batch #AMX-88</p>
+                        </div>
+                        <span class="text-amber-300 font-bold">Low (42 packs)</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-900/70 border border-white/10 flex justify-between items-center">
+                        <div>
+                            <p class="font-bold">IV Normal Saline 1L</p>
+                            <p class="text-slate-400 text-xs">Batch #SLN-19</p>
+                        </div>
+                        <span class="text-emerald-300 font-bold">Healthy (310 units)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Billing Tab -->
+            <div id="panel-billing" class="moh-panel hidden space-y-4">
+                <h2 class="text-2xl font-bold">Billing & Insurance Reconciliation</h2>
+                <p class="text-slate-300 text-sm leading-relaxed">
+                    Automatically matches lab orders, pharmacy dispensing logs, and CBHI/insurance coverage before discharge receipt generation.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const tabs = document.querySelectorAll('.moh-tab');
+        const panels = document.querySelectorAll('.moh-panel');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const target = tab.dataset.tab;
+
+                tabs.forEach(t => {
+                    t.classList.remove('bg-brand', 'text-white');
+                    t.classList.add('bg-slate-800/70', 'text-slate-300');
+                });
+                tab.classList.remove('bg-slate-800/70', 'text-slate-300');
+                tab.classList.add('bg-brand', 'text-white');
+
+                panels.forEach(panel => {
+                    panel.classList.toggle('hidden', panel.id !== `panel-${target}`);
+                });
+            });
+        });
+
+        let tokenNum = 106;
+        let queueCount = 14;
+        const queueBody = document.getElementById('queueBody');
+        const queueCountEl = document.getElementById('queueCount');
+
+        document.getElementById('checkInBtn').addEventListener('click', () => {
+            queueCount += 1;
+            queueCountEl.textContent = String(queueCount);
+
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+                <td class="py-3 pr-4 font-mono">MOH-${tokenNum++}</td>
+                <td class="py-3 pr-4">Walk-in Patient</td>
+                <td class="py-3 pr-4">General Triage</td>
+                <td class="py-3"><span class="px-2.5 py-1 rounded-full bg-cyan-500/20 text-cyan-300 text-xs font-bold">Queued</span></td>
+            `;
+            queueBody.prepend(tr);
+        });
+    </script>
+</body>
+</html>
